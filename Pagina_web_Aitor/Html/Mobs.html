@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+         <link rel="stylesheet" id="estilos" href="../Css/CSS_Mobs.css">
+         <script src="../JS/JS_Mobs.js"></script>
+    </head>
+    <body onload="finicio()">
+        <div class="con"> 
+            <header>
+                <h1>Guía de Minecraft</h1>
+            </header>
+            <nav>
+                <ul>
+                    <a href="General.html"><li>General</li></a>
+                    <a href="Biomas.html"><li>Biomas</li></a>
+                    <a href="Mobs.html"><li>Mobs</li></a>
+                </ul>
+                <input type="button" id="noche" value="Modo noche" onclick="fmodnoche()">
+                <input type="button" id="dia" value="Modo día" onclick="fmoddia()">
+            </nav>
+            <main>
+                <h2>Estos son algunos de los Mobs que tiene el juego</h2>
+                <div class="cont">
+                    <div class="I">
+                        <h3>🧟 Zombi</h3>
+                        <img src="../Imagenes/Zombi.png">
+                        <p>Enemigo común que aparece de noche y ataca al jugador.</p>
+                    </div>
+                    <div class="I">
+                        <h3>💀 Esqueleto</h3>
+                        <img src="../Imagenes/Esqueleto.png">
+                        <p>Dispara flechas a distancia; molesto y peligroso.</p>
+                    </div>
+                    <div class="I">
+                        <h3>🕷️ Araña</h3>
+                        <img src="../Imagenes/Araña.png">
+                        <p>Trepa paredes y es rápida, pero neutral de día.</p>
+                    </div>
+                    <div class="I">
+                        <h3>🟩 Creeper</h3>
+                        <img src="../Imagenes/Creeper.png">
+                        <p>Se acerca en silencio y explota 💥.</p>
+                    </div>
+                    <div class="I">
+                        <h3>👁️‍🗨️ Enderman</h3>
+                        <img src="../Imagenes/Enderman.png">
+                        <p>Alto y misterioso; se enfada si lo miras a los ojos.</p>
+                    </div>
+                    <div class="I">
+                        <h3>🐄 Vaca</h3>
+                        <img src="../Imagenes/Vaca.webp">
+                        <p>Mob pasivo que da comida y cuero.</p>
+                    </div>
+                    <div class="I">
+                        <h3>🐺 Lobo</h3>
+                        <img src="../Imagenes/Lobo.png">
+                        <p>Puede domesticarse y ayudarte en combate.</p>
+                    </div>
+                </div>
+                <input type="button" id="boton" onclick="fpasar()" value="SIGUIENTE MOB"></input> 
+            </main>
+            <footer>
+                <p>Aitor Hernández Hernández</p>
+            </footer>
+        </div>
+    </body>
+</html>

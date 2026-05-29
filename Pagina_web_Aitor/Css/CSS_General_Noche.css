@@ -1,0 +1,139 @@
+            /* TABLET */
+            @media (min-width: 768px){
+                nav ul a{
+                    width: auto;
+                }
+
+                li{
+                    width: 200px;
+                }
+            }
+
+            /* ORDENADOR */
+            @media (min-width: 1024px){
+                .con{
+                    grid-template-areas: 
+                    "header header"
+                    "nav nav"
+                    "main main"
+                    "footer footer";
+                }
+
+                nav ul{
+                    flex-wrap: nowrap;
+                }
+
+                li{
+                    width: 250px;
+                }
+            }
+            body{
+                background-color: black;
+            }
+            .con{
+                display: grid;
+                grid-template-areas: 
+                "header"
+                "nav"
+                "main"
+                "footer";
+            }
+            header{
+                grid-area: header;
+                background-color:gainsboro;
+                display: flex;
+                justify-content: center;
+            }
+            nav{
+                grid-area: nav;
+                background-color:darkslateblue;
+                display: flex;
+                justify-content: center;
+            }
+            li{
+                display: flex;
+                list-style: none;
+                border: solid black 1px;
+                height: 50px;
+                justify-content: center;
+                align-items: center;
+                font-size: 25px;
+                max-width: 300px;
+                padding: 10px;
+            }
+            li:hover{
+                background-color:white;
+            }
+            a{
+                display: flex;
+                float: left;
+                text-decoration: none;
+                color: black
+            }
+            a:hover{
+                color:red
+            }
+            #dia{
+                margin-top: 17px;
+                height: 70px;
+                background-color: gold;
+            }
+            #noche{
+                margin-left:50px;
+                margin-top: 17px;
+                height: 70px;
+                background-color:peru;
+            }
+            main{
+                grid-area: main;
+                background-image: url(../Imagenes/FF.jpg);
+                background-size: cover; 
+                background-repeat: no-repeat; 
+                background-position: center; 
+                background-attachment: fixed;
+                padding: 20px;
+                color: white;
+                font-weight: bold;                
+                font-size: 25px;
+            }
+            td{
+                padding: 10px;
+                color: white;
+            }
+            .historia{
+                border: 1px solid white;
+                border-collapse: collapse;
+                padding: 10px;
+            }
+            form{
+                width: 100%;
+            }
+            form table{
+                width: 100%;
+            }
+
+            form table td{
+                display: block;
+                width: 100%;
+            }
+            input[type="submit"]{
+                width: 200px;
+                height: 50px;
+            }
+            input[type="submit"]:hover{
+                background-color: green;
+            }
+            #subir{
+                width: 100%;
+                height: 50px;
+                background-color: gainsboro;
+                border-radius: 20px;
+                font-size: 30px;
+                font-family: Franklin Gothic Medium;
+                margin-top: 20px;
+            }
+            footer{
+                grid-area: footer;
+                background-color:darkgray;
+                padding: 20px;
+            }

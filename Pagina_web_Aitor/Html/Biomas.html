@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" id="estilos" href="../Css/CSS_Biomas.css">
+    </head>
+    <body>
+        <div class="con"> 
+            <header>
+                <h1>Guía de Minecraft</h1>
+            </header>
+            <nav>
+                <ul>
+                    <a href="General.html"><li>General</li></a>
+                    <a href="Biomas.html"><li>Biomas</li></a>
+                    <a href="Mobs.html"><li>Mobs</li></a>
+                </ul>
+                <input type="button" id="noche" value="Modo noche" onclick="fmodnoche()">
+                <input type="button" id="dia" value="Modo día" onclick="fmoddia()">
+            </nav>
+            <main>
+                <div class="imagenes">
+                    <h2>Estos son algunos de los Biomas que tiene el juego</h2>
+                    <input type="text" id="buscador" placeholder="Buscar bioma... (ej: nieve, agua, bosque)">
+                    <p id="sinResultados">Ningún bioma coincide con tu búsqueda.</p>
+                    <h3>🌲 Bosque</h3>
+                    <img src="../Imagenes/Bosque.png">
+                    <p>Muchos árboles, animales y recursos básicos. Ideal para empezar.</p>
+                    <h3>🌵 Desierto</h3>
+                    <img src="../Imagenes/Desierto.jpg">
+                    <p>Arena, cactus y templos; casi sin agua ni vegetación.</p>
+                    <h3>🌿 Selva</h3>
+                    <img src="../Imagenes/Selva.png">
+                    <p>Vegetación densa, árboles gigantes y templos ocultos.</p>
+                    <h3>❄️ Taiga nevada</h3>
+                    <img src="../Imagenes/Taiga nevada.jpg">
+                    <p>Bosques fríos con nieve, lobos y aldeas ocasionales.</p>
+                    <h3>🌊 Océano</h3>
+                    <img src="../Imagenes/Océano.jpg">
+                    <p>Grandes masas de agua con ruinas, barcos hundidos y vida marina.</p>
+                    <h3>🍄 Isla de hongos</h3>
+                    <img src="../Imagenes/Isla de hongos.jpg">
+                    <p>Bioma raro con vacas mooshroom y sin mobs hostiles.</p>
+                    <h3>⛰️ Montañas</h3>
+                    <img src="../Imagenes/Montañas.jpg">
+                    <p>Terreno elevado con vistas impresionantes y minerales como esmeraldas.</p>
+                </div>
+            </main>
+            <footer>
+                <p>Aitor Hernández Hernández</p>
+            </footer>
+        </div>
+        <script src="../JS/JS_Biomas.js"></script>
+    </body>
+</html>

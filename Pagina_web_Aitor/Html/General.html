@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+         <link id="estilos" rel="stylesheet" href="../Css/CSS_General.css">
+        <script src="../JS/JS_General.js"></script>
+    </head>
+    <body>
+        <div class="con"> 
+            <header>
+                <h1>Guía de Minecraft</h1>
+            </header>
+            <nav>
+                <ul>
+                    <a href="General.html"><li>General</li></a>
+                    <a href="Biomas.html"><li>Biomas</li></a>
+                    <a href="Mobs.html"><li>Mobs</li></a>
+                </ul>
+                <input type="button" id="noche" value="Modo noche" onclick="fmodnoche()">
+                <input type="button" id="dia" value="Modo día" onclick="fmoddia()">
+            </nav>
+            <main>
+                <h2>Bienvenid@, aqui encontraras información relevante al videojuego Minecraft</h2>
+                <h3>¿Qué es Minecraft?</h3>
+                <p>Minecraft es un popular videojuego tipo sandbox (mundo abierto) y de construcción, 
+                    donde los jugadores exploran un mundo infinito basado en bloques 3D para extraer recursos, 
+                    crear herramientas y construir estructuras. No tiene un objetivo fijo, permitiendo libertad creativa en modo supervivencia o creativo.</p>
+                <h3>Historia del Minecraft</h3>
+                <p>Minecraft fue creado en 2009 por Markus "Notch" Persson como un proyecto indie 
+                    independiente inspirado en juegos como Infiniminer. Desarrollado por Mojang Studios, 
+                    pasó de ser un prototipo de bloques básico ("Cave Game") a un fenómeno global, 
+                    lanzado oficialmente en 2011. Microsoft adquirió el juego en 2014, convirtiéndolo 
+                    en uno de los más vendidos de la historia.</p>
+                <h3>Hitos Clave en la Historia de Minecraft:</h3>
+                <table class="historia">
+                    <tr>
+                        <th class="historia">2009: El Origen:</th>
+                        <td class="historia">Markus Persson ("Notch") crea el juego, lanzando la versión "Classic" tras experimentar con un prototipo llamado Cave Game el 13 de mayo.</td>
+                    </tr>
+                    <tr>
+                        <th class="historia">2010: Fases Alpha/Beta:</th>
+                        <td class="historia"> Se introduce el modo supervivencia, la redstone, el ciclo día/noche y la primera comida. La comunidad crece, y la leyenda de "Herobrine" nace como un mito popular.</td>
+                    </tr>
+                    <tr>
+                        <th class="historia">2011: Lanzamiento Oficial (1.0):</th>
+                        <td class="historia">El juego sale oficialmente el 18 de noviembre, introduciendo la dimensión del End y el combate contra el Ender Dragon.</td>
+                    </tr>
+                    <tr>
+                        <th class="historia">2014: Adquisición por Microsoft:/th>
+                        <td class="historia">Microsoft compra Mojang por $2.500 millones de dólares, y Notch deja la empresa.</td>
+                    </tr>
+                    <tr>
+                        <th class="historia">2016-2018: Expansión:</th>
+                        <td class="historia"> Se lanza Minecraft Education y Better Together (unificando consolas, móviles y PC en la versión Bedrock).</td>
+                    </tr>
+                    <tr>
+                        <th class="historia">2019-Presente: Renacimiento:</th>
+                        <td class="historia">Actualizaciones importantes como la Village & Pillage (1.14), Nether Update (1.16) y Caves & Cliffs (1.17/1.18) revitalizan el juego. </td>
+                    </tr>
+                </table>
+                <h3>Hablanos de ti</h3>
+                <form>
+                    <fieldset>
+                        <legend>Datos personales</legend>
+                        <table>
+                            <tr>
+                                <td>
+                                    <label>Nombre:</label>
+                                </td>
+                                <td>
+                                    <input type="text" name="nombre" minlength="2" placeholder="" required>
+                                </td>
+                                <td>
+                                    <laber>Apellidos</laber>
+                                </td>
+                                <td>
+                                    <input type="text" name="apellidos" minlength="2" placeholder="" required>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <label>Teléfono:</label>
+                                </td>
+                                <td>
+                                    <input type="text" name="telefono" maxlength="9" placeholder="9 dígitos" pattern="[0-9]{9}">
+                                </td>
+                                <td>
+                                    <label>Fecha de<br>nacimiento:</label>
+                                </td>
+                                <td>
+                                    <input type="date" placeholder=""> 
+                                </td>
+                               </tr>
+                        </table>
+                    </fieldset><br>
+                    <fieldset>
+                        <legend>Nivel de interes sobre el juego</legend>
+                        <label>1</label>
+                        <input type="range" name="interes" min="1" max="10">
+                        <label>10</label>
+                    </fieldset>
+                    <fieldset>
+                        <legend>Mobs favotiros</legend>
+                        <table>
+                            <tr>
+                                <td>
+                                    <label><input type="checkbox" name="Mob_Zombie" value="Zombie">Zombie</label>
+                                </td>
+                                <td>
+                                    <label><input type="checkbox" name="Mob_Esqueleto" value="Esqueleto">Esqueleto</label>
+                                </td>
+                                <td>
+                                    <label><input type="checkbox" name="Mob_Crepper" value="Crepper">Crepper</label>
+                                </td>
+                            </tr>
+                        </table>
+                    </fieldset>
+                    <fieldset>
+                        <legend>¿Por qué te gusta el juego?</legend>
+                        <textarea name="Comentarios" placeholder="Maximo 200 carácteres"></textarea>
+                    </fieldset>
+                    <input type="submit" value="Enviar">
+                </form>
+                <input id="subir" type="button" value="Volver al principio" onclick="fprincipio()">
+            </main>
+            <footer>
+                <p>Aitor Hernández Hernández</p>
+            </footer>
+        </div>
+    </body>
+</html>
